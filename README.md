@@ -1,16 +1,30 @@
-## Hi there 👋
+# 👋 Olá! Eu sou Júlio
 
-<!--
-**juliogsamico1998/juliogsamico1998** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Ciência da Computação** na **Cesar School**, atualmente(primeiro semestre de 2025) finalizando o 1. Sou bacharel em **Direito pela UPE** e estou em transição de carreira para a área de tecnologia
 
-Here are some ideas to get you started:
+Até o momento, tive um contato maior com a linguagem Python. Também tive um contato inicial com HTML, CSS e JavaScript para criar minha primeira página web. Nos próximos semestres, pretendo me aprofundar no estudo de linguagens de programação, aprender mais e encontrar uma área com a qual me identifique mais.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🎯 Áreas de Interesse
+
+- Desenvolvimento de páginas web
+- Linguagens de programação
+
+---
+
+## 📫 Contato profissional
+
+- ✉️ E-mail: jsamico1998@gmail.com
+- 💼 LinkedIn: [linkedin.com/in/juliogusmao](https://www.linkedin.com/in/juliogusmao/)
+
+---
+
+## 🛠️ Tecnologias que estou estudando
+
+- HTML, CSS
+- JavaScript
+- Python
+- Git e GitHub
+
+---
