@@ -2,7 +2,7 @@
 
 Estudante de **Ciência da Computação** na **Cesar School**, atualmente(primeiro semestre de 2025) finalizando o 1. Sou bacharel em **Direito pela UPE** e estou em transição de carreira para a área de tecnologia
 
-Até o momento, tive um contato maior com a linguagem Python. Também tive um contato inicial com HTML, CSS e JavaScript para criar minha primeira página web. Nos próximos semestres, pretendo me aprofundar no estudo de linguagens de programação, aprender mais e encontrar uma área com a qual me identifique mais.
+Até o momento, tive um contato maior com a linguagem Python. Também tive um contato inicial com HTML, CSS e JavaScript para criar minha primeira página web. Também aprendi posteriormente C, C++, Java e SQL. Nos próximos semestres, pretendo me aprofundar no estudo de linguagens de programação, aprender mais e encontrar uma área com a qual me identifique mais.
 
 ---
 
@@ -22,9 +22,11 @@ Até o momento, tive um contato maior com a linguagem Python. Também tive um co
 
 ## 🛠️ Tecnologias que estou estudando
 
-- HTML, CSS
-- JavaScript
+- HTML, CSS e JavaScript
 - Python
+- C e C++
+- Java
+- SQL
 - Git e GitHub
 
 ---
